@@ -28,9 +28,9 @@ none
 ## constructor
 - Entity()
 ## method
-- display()
+- void display()
 <br>none<br><br>
-- update()
+- void update()
 <br>none<br><br>
-- setColor(java.awt.Color c)
+- void setColor(java.awt.Color c)
 <br>Entityの色を c に設定
