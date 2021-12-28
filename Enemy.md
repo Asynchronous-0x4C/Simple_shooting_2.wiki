@@ -17,21 +17,21 @@ none
 ## Constructor
 - Enemy()
 ## Method
-- display()
+- void display()
 <br>none<br><br>
-- update()
+- void update()
 <br>none<br><br>
-- setSize(float size)
+- void setSize(float size)
 <br>大きさを引数に設定<br><br>
-- printHP()
+- void printHP()
 <br>HPの表示<br><br>
-- setHP(double HP)
+- void setHP(double HP)
 <br>上限HPと現在のHPを引数に設定<br><br>
-- updateVertex()
+- void updateVertex()
 <br>左上、左下、右上、右下の頂点座標を更新<br><br>
-- BulletCollision()
+- void BulletCollision()
 <br>Bulletとの衝突判定<br><br>
-- Down()
+- void Down()
 <br>HP<=0で呼び出される<br><br>
-- Collision()
+- void Collision()
 <br>壁との衝突判定、押し出し<br><br>
