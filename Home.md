@@ -20,6 +20,6 @@
 - NormalButton
 - ComponentSet
 ## interface
-- Egent
+- [Egent](https://github.com/0b1001100/Simple_shooting_2/wiki/Egent)
 - SelectEvent
 - ChangeEvent
