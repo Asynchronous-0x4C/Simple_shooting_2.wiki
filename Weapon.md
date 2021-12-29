@@ -5,7 +5,7 @@ none
 - [Equipment](https://github.com/0b1001100/Simple_shooting_2/wiki/Equipment)
 ## field
 - heatCapacity heat
-- Entity parent
+- [Entity](https://github.com/0b1001100/Simple_shooting_2/wiki/Entity) parent
 - boolean autoShot
 - boolean pHeat
 - boolean empty
