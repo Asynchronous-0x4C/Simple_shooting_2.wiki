@@ -4,7 +4,7 @@
 - [Entity](https://github.com/0b1001100/Simple_shooting_2/wiki/Entity)
 - [Enemy](https://github.com/0b1001100/Simple_shooting_2/wiki/Enemy)
 - Myself
-- Weapon
+- [Weapon](https://github.com/0b1001100/Simple_shooting_2/wiki/Weapon)
 - Status
 - heatCapacity
 - Particle
