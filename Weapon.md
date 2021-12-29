@@ -27,7 +27,7 @@ none
 - int type
 - [Color](https://docs.oracle.com/javase/jp/7/api/java/awt/Color.html) bulletColor
 ## Constructor
-- Weapon(Entity e)
+- Weapon([Entity](https://github.com/0b1001100/Simple_shooting_2/wiki/Entity) e)
 <br>e : 親となるEntity
 ## Method
 - void setType(int t)
