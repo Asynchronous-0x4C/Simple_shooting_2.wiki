@@ -2,7 +2,7 @@
 ## extend
 none
 ## implement
-- Equipment
+- [Equipment](https://github.com/0b1001100/Simple_shooting_2/wiki/Equipment)
 ## field
 - heatCapacity heat
 - Entity parent
