@@ -4,9 +4,9 @@
 ## implement
 none
 ## field
-- Weapon useWeapon
+- [Weapon](https://github.com/0b1001100/Simple_shooting_2/wiki/Weapon) useWeapon
 <br>使用しているWeapon<br><br>
-- Weapon ShotWeapon
+- [Weapon](https://github.com/0b1001100/Simple_shooting_2/wiki/Weapon) ShotWeapon
 <br>衝突したBulletを生成したWeapon<br><br>
 - float size
 <br>自身の大きさ<br><br>
