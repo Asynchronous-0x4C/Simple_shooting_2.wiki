@@ -4,9 +4,9 @@ none
 ## implement
 none
 ## field
-none
-## Constructor
 - ATTAK
 - DEFENSE
+## Constructor
+none
 ## Method
 none
