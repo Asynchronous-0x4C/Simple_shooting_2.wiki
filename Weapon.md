@@ -1,0 +1,43 @@
+# Weapon
+## extend
+none
+## implement
+- Equipment
+## field
+- heatCapacity heat
+- Entity parent
+- boolean autoShot
+- boolean pHeat
+- boolean empty
+- String name
+- float power
+- float speed
+- float diffuse
+- float coolTime
+- float heatUP
+- float coolDown
+- int bulletNumber
+- int bulletMaxAge
+- int Attribute
+- int itemNumber
+- int loadNumber
+- int loadedNumber
+- int reloadTime
+- int maxReloadTime
+- int type
+- [Color](https://docs.oracle.com/javase/jp/7/api/java/awt/Color.html) bulletColor
+## Constructor
+- Weapon(Entity e)
+<br>e : 親となるEntity
+## Method
+- void setType(int t)
+- void setPower(float p)
+- void setSpeed(float s)
+- void setColor([Color](https://docs.oracle.com/javase/jp/7/api/java/awt/Color.html) c)
+- void setColor(int r,int g,int b)
+- void setDiffuse(float rad)
+- void setCoolTime(float t)
+- void setName(String s)
+- void setAttribute(int a)
+- void setAutoShot(boolean a)
+- void setMaxAge(int i)
