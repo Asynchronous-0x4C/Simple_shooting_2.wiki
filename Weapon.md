@@ -5,7 +5,9 @@ none
 - [Equipment](https://github.com/0b1001100/Simple_shooting_2/wiki/Equipment)
 ## field
 - heatCapacity heat
+<br>現在の熱容量と温度に関するパラメータ<br><br>
 - [Entity](https://github.com/0b1001100/Simple_shooting_2/wiki/Entity) parent
+<br>この武器を使用しているEntity<br><br>
 - boolean autoShot
 - boolean pHeat
 - boolean empty
