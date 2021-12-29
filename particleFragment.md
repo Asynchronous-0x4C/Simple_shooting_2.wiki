@@ -13,8 +13,8 @@ none
 - particleFragment(PVector pos,
 PVector vel,Color c,float size)
 ## Method
-- particleFragment setSize(float f)
-- particleFragment setColor(Color c)
-- particleFragment setAlpha(int a)
+- [particleFragment](https://github.com/0b1001100/Simple_shooting_2/wiki/particleFragment) setSize(float f)
+- [particleFragment](https://github.com/0b1001100/Simple_shooting_2/wiki/particleFragment) setColor(Color c)
+- [particleFragment](https://github.com/0b1001100/Simple_shooting_2/wiki/particleFragment) setAlpha(int a)
 - void display()
 - void update()
