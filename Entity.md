@@ -1,6 +1,6 @@
 # Entity
 ## interface
-- Egent
+- [Egent](https://github.com/0b1001100/Simple_shooting_2/wiki/Egent)
 ## file
 [Shooting_entities.pde](https://github.com/0b1001100/Simple_shooting_2/blob/master/Shooting_entities.pde)
 ## extend
@@ -34,5 +34,5 @@ none
 <br>none<br><br>
 - void update()
 <br>none<br><br>
-- void setColor(java.awt.Color c)
+- void setColor([Color](https://docs.oracle.com/javase/jp/7/api/java/awt/Color.html) c)
 <br>Entityの色を c に設定
