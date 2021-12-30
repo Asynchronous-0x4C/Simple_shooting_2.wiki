@@ -4,7 +4,7 @@ none
 ## implement
 none
 ## field
-- ArrayList\<particleFragment\> particles
+- ArrayList\<[particleFragment](https://github.com/0b1001100/Simple_shooting_2/wiki/particleFragment)\> particles
 - boolean isDead
 - Color pColor
 - float min
