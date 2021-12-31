@@ -7,7 +7,7 @@
 - [Weapon](https://github.com/0b1001100/Simple_shooting_2/wiki/Weapon)
 - Status
 - heatCapacity
-- Particle
+- [Particle](https://github.com/0b1001100/Simple_shooting_2/wiki/Particle)
 - [particleFragment](https://github.com/0b1001100/Simple_shooting_2/wiki/particleFragment)
 - Fields
 - MetaTileManagement
